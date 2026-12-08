@@ -1,1 +1,2 @@
-this project manage external exam
+this project manage external examCollege Management System
+Welcome to Student Portal
